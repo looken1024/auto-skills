@@ -1,9 +1,9 @@
 {
-  "last_report_path": "/home/ubuntu/.hermes/logs/curator/20261122-001108",
-  "last_run_at": "2026-11-22T00:11:08.609156+00:00",
-  "last_run_duration_seconds": 0.477905,
-  "last_run_summary": "auto: 2 marked stale; llm: skipped (consolidation off)",
+  "last_report_path": "/home/ubuntu/.hermes/logs/curator/20261129-010254",
+  "last_run_at": "2026-11-29T01:02:54.424208+00:00",
+  "last_run_duration_seconds": 0.454113,
+  "last_run_summary": "auto: 1 marked stale; llm: skipped (consolidation off)",
   "last_run_summary_shown_at": null,
   "paused": false,
-  "run_count": 10
+  "run_count": 11
 }
