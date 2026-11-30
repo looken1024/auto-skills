@@ -1,235 +1,241 @@
 {
- "last_run": "2026-11-29",
- "note": "只跟踪仍在 topics 池内的节令词；过期即从 topics.json / topics_stunning.json 移除",
- "entries": [
-  {
-   "cn": "长城初雪",
-   "en": "great wall of china snow winter mountain",
-   "expires": "2026-12-15",
-   "added": "2026-11-15"
-  },
-  {
-   "cn": "故宫雪景",
-   "en": "forbidden city beijing snow covered roofs",
-   "expires": "2026-12-15",
-   "added": "2026-11-15"
-  },
-  {
-   "cn": "雾凇",
-   "en": "hoarfrost covered trees winter forest",
-   "expires": "2026-12-15",
-   "added": "2026-11-15"
-  },
-  {
-   "cn": "初冬芦苇",
-   "en": "golden reed grass wetland winter sunset",
-   "expires": "2026-11-30",
-   "added": "2026-11-15"
-  },
-  {
-   "cn": "圣诞市集",
-   "en": "christmas market night lights festive stalls",
-   "expires": "2026-12-26",
-   "added": "2026-11-15"
-  },
-  {
-   "cn": "小雪",
-   "en": "light snow falling pine forest winter",
-   "expires": "2026-12-06",
-   "added": "2026-11-16"
-  },
-  {
-   "cn": "雪乡",
-   "en": "snow covered wooden village houses winter",
-   "expires": "2027-02-28",
-   "added": "2026-11-16"
-  },
-  {
-   "cn": "候鸟湿地",
-   "en": "migratory birds wetland lake winter flock",
-   "expires": "2027-03-15",
-   "added": "2026-11-16"
-  },
-  {
-   "cn": "圣诞灯光",
-   "en": "christmas lights street night decoration bokeh",
-   "expires": "2026-12-27",
-   "added": "2026-11-16"
-  },
-  {
-   "cn": "城市初雪",
-   "en": "snowy city street night winter",
-   "expires": "2027-02-28",
-   "added": "2026-11-17"
-  },
-  {
-   "cn": "围炉煮茶",
-   "en": "outdoor tea kettle campfire winter snow",
-   "expires": "2027-02-28",
-   "added": "2026-11-17"
-  },
-  {
-   "cn": "滑雪场",
-   "en": "ski resort snowy mountain slope",
-   "expires": "2027-03-15",
-   "added": "2026-11-17"
-  },
-  {
-   "cn": "三峡红叶",
-   "en": "yangtze river autumn foliage cliff",
-   "expires": "2026-12-10",
-   "added": "2026-11-18"
-  },
-  {
-   "cn": "冬日晨霜",
-   "en": "winter morning sunrise frost field",
-   "expires": "2027-02-28",
-   "added": "2026-11-18"
-  },
-  {
-   "cn": "冰瀑",
-   "en": "frozen waterfall ice cliff winter",
-   "expires": "2027-02-28",
-   "added": "2026-11-19"
-  },
-  {
-   "cn": "水杉林",
-   "en": "red cypress trees lake reflection autumn",
-   "expires": "2026-12-31",
-   "added": "2026-11-20"
-  },
-  {
-   "cn": "梯田冬水",
-   "en": "rice terraces water reflection sunrise",
-   "expires": "2027-03-15",
-   "added": "2026-11-20"
-  },
-  {
-   "cn": "柿子红了",
-   "en": "persimmon tree autumn orange fruit",
-   "expires": "2026-12-31",
-   "added": "2026-11-20"
-  },
-  {
-   "cn": "梧桐落叶",
-   "en": "plane trees avenue autumn yellow leaves",
-   "expires": "2026-12-10",
-   "added": "2026-11-21"
-  },
-  {
-   "cn": "橘子红了",
-   "en": "ripe oranges hanging tree branch sunlight",
-   "expires": "2027-01-15",
-   "added": "2026-11-21"
-  },
-  {
-   "cn": "火锅",
-   "en": "chinese hot pot boiling soup",
-   "expires": "2027-02-15",
-   "added": "2026-11-22"
-  },
-  {
-   "cn": "冬日云海",
-   "en": "sea of clouds mountain peak sunrise",
-   "expires": "2027-02-28",
-   "added": "2026-11-22"
-  },
-  {
-   "cn": "菊花",
-   "en": "chrysanthemum flower field autumn bloom",
-   "expires": "2026-12-05",
-   "added": "2026-11-22"
-  },
-  {
-   "cn": "日照金山",
-   "en": "golden sunrise light on snow mountain peak",
-   "expires": "2027-03-15",
-   "added": "2026-11-23"
-  },
-  {
-   "cn": "脐橙",
-   "en": "orange orchard trees ripe fruit harvest",
-   "expires": "2027-01-31",
-   "added": "2026-11-23"
-  },
-  {
-   "cn": "枫叶",
-   "en": "red maple leaves autumn tree canopy",
-   "expires": "2026-12-10",
-   "added": "2026-11-23"
-  },
-  {
-   "cn": "银杏",
-   "en": "ginkgo tree avenue golden yellow leaves autumn",
-   "expires": "2026-12-15",
-   "added": "2026-11-24"
-  },
-  {
-   "cn": "糖炒栗子",
-   "en": "roasted chestnuts street vendor winter",
-   "expires": "2027-01-20",
-   "added": "2026-11-24"
-  },
-  {
-   "cn": "草莓",
-   "en": "strawberry picking greenhouse harvest",
-   "expires": "2027-02-28",
-   "added": "2026-11-25"
-  },
-  {
-   "cn": "冬樱花",
-   "en": "pink cherry blossom tree winter bloom",
-   "expires": "2027-01-10",
-   "added": "2026-11-25"
-  },
-  {
-   "cn": "雪地玩雪",
-   "en": "children playing snow snowman winter fun",
-   "expires": "2027-02-28",
-   "added": "2026-11-26"
-  },
-  {
-   "cn": "冰雪大世界冰灯",
-   "en": "ice sculpture festival night lights",
-   "expires": "2027-02-28",
-   "added": "2026-11-26"
-  },
-  {
-   "cn": "雪中泡汤",
-   "en": "winter hot tub outdoor snow",
-   "expires": "2027-02-28",
-   "added": "2026-11-27"
-  },
-  {
-   "cn": "冰湖冬捕",
-   "en": "ice fishing frozen lake winter people",
-   "expires": "2027-02-15",
-   "added": "2026-11-27"
-  },
-  {
-   "cn": "雪原奔马",
-   "en": "mongolian horse rider snow",
-   "expires": "2027-02-28",
-   "added": "2026-11-28",
-   "src": "内蒙古第22届冰雪那达慕 12-07 牙克石"
-  },
-  {
-   "cn": "网红大雪人",
-   "en": "snowman winter snow",
-   "expires": "2027-02-28",
-   "added": "2026-11-29"
-  },
-  {
-   "cn": "雪地驯鹿",
-   "en": "reindeer snow forest lapland",
-   "expires": "2027-02-28",
-   "added": "2026-11-29"
-  },
-  {
-   "cn": "漠河极光",
-   "en": "aurora borealis night sky snow forest",
-   "expires": "2027-03-15",
-   "added": "2026-11-29"
-  }
- ]
+  "last_run": "2026-11-30",
+  "note": "只跟踪仍在 topics 池内的节令词；过期即从 topics.json / topics_stunning.json 移除",
+  "entries": [
+    {
+      "cn": "长城初雪",
+      "en": "great wall of china snow winter mountain",
+      "expires": "2026-12-15",
+      "added": "2026-11-15"
+    },
+    {
+      "cn": "故宫雪景",
+      "en": "forbidden city beijing snow covered roofs",
+      "expires": "2026-12-15",
+      "added": "2026-11-15"
+    },
+    {
+      "cn": "雾凇",
+      "en": "hoarfrost covered trees winter forest",
+      "expires": "2026-12-15",
+      "added": "2026-11-15"
+    },
+    {
+      "cn": "圣诞市集",
+      "en": "christmas market night lights festive stalls",
+      "expires": "2026-12-26",
+      "added": "2026-11-15"
+    },
+    {
+      "cn": "小雪",
+      "en": "light snow falling pine forest winter",
+      "expires": "2026-12-06",
+      "added": "2026-11-16"
+    },
+    {
+      "cn": "雪乡",
+      "en": "snow covered wooden village houses winter",
+      "expires": "2027-02-28",
+      "added": "2026-11-16"
+    },
+    {
+      "cn": "候鸟湿地",
+      "en": "migratory birds wetland lake winter flock",
+      "expires": "2027-03-15",
+      "added": "2026-11-16"
+    },
+    {
+      "cn": "圣诞灯光",
+      "en": "christmas lights street night decoration bokeh",
+      "expires": "2026-12-27",
+      "added": "2026-11-16"
+    },
+    {
+      "cn": "城市初雪",
+      "en": "snowy city street night winter",
+      "expires": "2027-02-28",
+      "added": "2026-11-17"
+    },
+    {
+      "cn": "围炉煮茶",
+      "en": "outdoor tea kettle campfire winter snow",
+      "expires": "2027-02-28",
+      "added": "2026-11-17"
+    },
+    {
+      "cn": "滑雪场",
+      "en": "ski resort snowy mountain slope",
+      "expires": "2027-03-15",
+      "added": "2026-11-17"
+    },
+    {
+      "cn": "三峡红叶",
+      "en": "yangtze river autumn foliage cliff",
+      "expires": "2026-12-10",
+      "added": "2026-11-18"
+    },
+    {
+      "cn": "冬日晨霜",
+      "en": "winter morning sunrise frost field",
+      "expires": "2027-02-28",
+      "added": "2026-11-18"
+    },
+    {
+      "cn": "冰瀑",
+      "en": "frozen waterfall ice cliff winter",
+      "expires": "2027-02-28",
+      "added": "2026-11-19"
+    },
+    {
+      "cn": "水杉林",
+      "en": "red cypress trees lake reflection autumn",
+      "expires": "2026-12-31",
+      "added": "2026-11-20"
+    },
+    {
+      "cn": "梯田冬水",
+      "en": "rice terraces water reflection sunrise",
+      "expires": "2027-03-15",
+      "added": "2026-11-20"
+    },
+    {
+      "cn": "柿子红了",
+      "en": "persimmon tree autumn orange fruit",
+      "expires": "2026-12-31",
+      "added": "2026-11-20"
+    },
+    {
+      "cn": "梧桐落叶",
+      "en": "plane trees avenue autumn yellow leaves",
+      "expires": "2026-12-10",
+      "added": "2026-11-21"
+    },
+    {
+      "cn": "橘子红了",
+      "en": "ripe oranges hanging tree branch sunlight",
+      "expires": "2027-01-15",
+      "added": "2026-11-21"
+    },
+    {
+      "cn": "火锅",
+      "en": "chinese hot pot boiling soup",
+      "expires": "2027-02-15",
+      "added": "2026-11-22"
+    },
+    {
+      "cn": "冬日云海",
+      "en": "sea of clouds mountain peak sunrise",
+      "expires": "2027-02-28",
+      "added": "2026-11-22"
+    },
+    {
+      "cn": "菊花",
+      "en": "chrysanthemum flower field autumn bloom",
+      "expires": "2026-12-05",
+      "added": "2026-11-22"
+    },
+    {
+      "cn": "日照金山",
+      "en": "golden sunrise light on snow mountain peak",
+      "expires": "2027-03-15",
+      "added": "2026-11-23"
+    },
+    {
+      "cn": "脐橙",
+      "en": "orange orchard trees ripe fruit harvest",
+      "expires": "2027-01-31",
+      "added": "2026-11-23"
+    },
+    {
+      "cn": "枫叶",
+      "en": "red maple leaves autumn tree canopy",
+      "expires": "2026-12-10",
+      "added": "2026-11-23"
+    },
+    {
+      "cn": "银杏",
+      "en": "ginkgo tree avenue golden yellow leaves autumn",
+      "expires": "2026-12-15",
+      "added": "2026-11-24"
+    },
+    {
+      "cn": "糖炒栗子",
+      "en": "roasted chestnuts street vendor winter",
+      "expires": "2027-01-20",
+      "added": "2026-11-24"
+    },
+    {
+      "cn": "草莓",
+      "en": "strawberry picking greenhouse harvest",
+      "expires": "2027-02-28",
+      "added": "2026-11-25"
+    },
+    {
+      "cn": "冬樱花",
+      "en": "pink cherry blossom tree winter bloom",
+      "expires": "2027-01-10",
+      "added": "2026-11-25"
+    },
+    {
+      "cn": "雪地玩雪",
+      "en": "children playing snow snowman winter fun",
+      "expires": "2027-02-28",
+      "added": "2026-11-26"
+    },
+    {
+      "cn": "冰雪大世界冰灯",
+      "en": "ice sculpture festival night lights",
+      "expires": "2027-02-28",
+      "added": "2026-11-26"
+    },
+    {
+      "cn": "雪中泡汤",
+      "en": "winter hot tub outdoor snow",
+      "expires": "2027-02-28",
+      "added": "2026-11-27"
+    },
+    {
+      "cn": "冰湖冬捕",
+      "en": "ice fishing frozen lake winter people",
+      "expires": "2027-02-15",
+      "added": "2026-11-27"
+    },
+    {
+      "cn": "雪原奔马",
+      "en": "mongolian horse rider snow",
+      "expires": "2027-02-28",
+      "added": "2026-11-28",
+      "src": "内蒙古第22届冰雪那达慕 12-07 牙克石"
+    },
+    {
+      "cn": "网红大雪人",
+      "en": "snowman winter snow",
+      "expires": "2027-02-28",
+      "added": "2026-11-29"
+    },
+    {
+      "cn": "雪地驯鹿",
+      "en": "reindeer snow forest lapland",
+      "expires": "2027-02-28",
+      "added": "2026-11-29"
+    },
+    {
+      "cn": "漠河极光",
+      "en": "aurora borealis night sky snow forest",
+      "expires": "2027-03-15",
+      "added": "2026-11-29"
+    },
+    {
+      "cn": "跨年烟火",
+      "en": "new year fireworks city night",
+      "expires": "2027-01-10",
+      "added": "2026-11-30"
+    },
+    {
+      "cn": "花灯夜游",
+      "en": "chinese lantern festival night",
+      "expires": "2027-02-20",
+      "added": "2026-11-30"
+    }
+  ]
 }
