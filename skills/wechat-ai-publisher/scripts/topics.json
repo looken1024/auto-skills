@@ -4,10 +4,6 @@
     "en": "rapeseed flower field"
   },
   {
-    "cn": "十六湖",
-    "en": "plitvice lakes croatia"
-  },
-  {
     "cn": "梅花盛开",
     "en": "plum blossom winter"
   },
@@ -70,10 +66,6 @@
   {
     "cn": "粉沙滩",
     "en": "pink sand beach"
-  },
-  {
-    "cn": "长滩岛",
-    "en": "boracay beach"
   },
   {
     "cn": "北海银滩",
@@ -180,16 +172,8 @@
     "en": "dark hedges"
   },
   {
-    "cn": "蓝眼泉",
-    "en": "blue eye spring albania"
-  },
-  {
     "cn": "泻湖",
     "en": "lagoon"
-  },
-  {
-    "cn": "火烈鸟",
-    "en": "flamingo"
   },
   {
     "cn": "帝企鹅",
@@ -302,10 +286,6 @@
   {
     "cn": "闽江",
     "en": "minjiang river"
-  },
-  {
-    "cn": "瓯江",
-    "en": "oujiang river"
   },
   {
     "cn": "乌苏里江",
@@ -452,10 +432,6 @@
     "en": "persimmon tree autumn orange fruit"
   },
   {
-    "cn": "梧桐落叶",
-    "en": "plane trees avenue autumn yellow leaves"
-  },
-  {
     "cn": "橘子红了",
     "en": "ripe oranges hanging tree branch sunlight"
   },
@@ -476,10 +452,6 @@
     "en": "Ailao Mountain forest"
   },
   {
-    "cn": "阿尔泰山",
-    "en": "Altai Mountains landscape"
-  },
-  {
     "cn": "念青唐古拉",
     "en": "Nyenchen Tanglha snow mountain"
   },
@@ -494,10 +466,6 @@
   {
     "cn": "昭苏草原",
     "en": "Zhaosu grassland Xinjiang"
-  },
-  {
-    "cn": "辽河",
-    "en": "Liaohe river wetland"
   },
   {
     "cn": "嫩江",
@@ -584,18 +552,6 @@
     "en": "peony flowers"
   },
   {
-    "cn": "芍药花",
-    "en": "herbaceous peony flowers"
-  },
-  {
-    "cn": "格桑花",
-    "en": "Tibetan wildflowers plateau"
-  },
-  {
-    "cn": "雪莲",
-    "en": "snow lotus flower"
-  },
-  {
     "cn": "红柳花",
     "en": "tamarisk flowers desert"
   },
@@ -614,10 +570,6 @@
   {
     "cn": "冰塔林",
     "en": "glacier seracs ice towers"
-  },
-  {
-    "cn": "蓝冰",
-    "en": "blue ice glacier"
   },
   {
     "cn": "冰裂缝",
@@ -670,10 +622,6 @@
   {
     "cn": "枫叶",
     "en": "red maple leaves autumn tree canopy"
-  },
-  {
-    "cn": "银杏",
-    "en": "ginkgo tree avenue golden yellow leaves autumn"
   },
   {
     "cn": "糖炒栗子",
@@ -730,10 +678,6 @@
   {
     "cn": "秋日森林",
     "en": "autumn forest"
-  },
-  {
-    "cn": "橡树林",
-    "en": "oak forest"
   },
   {
     "cn": "椰林",
@@ -812,14 +756,6 @@
     "en": "yellowstone national park"
   },
   {
-    "cn": "白沙沙漠",
-    "en": "white sands desert"
-  },
-  {
-    "cn": "猞猁",
-    "en": "lynx wild"
-  },
-  {
     "cn": "白头海雕",
     "en": "bald eagle"
   },
@@ -864,10 +800,6 @@
     "en": "marigold field"
   },
   {
-    "cn": "藤蔓丛林",
-    "en": "jungle vines"
-  },
-  {
     "cn": "雪原奔马",
     "en": "mongolian horse rider snow"
   },
@@ -886,5 +818,73 @@
   {
     "cn": "花灯夜游",
     "en": "chinese lantern festival night"
+  },
+  {
+    "cn": "黑森林",
+    "en": "black forest germany"
+  },
+  {
+    "cn": "秋日林间小路",
+    "en": "forest path autumn"
+  },
+  {
+    "cn": "桉树林",
+    "en": "eucalyptus forest"
+  },
+  {
+    "cn": "金合欢树",
+    "en": "acacia tree savanna"
+  },
+  {
+    "cn": "冰架",
+    "en": "antarctic ice shelf"
+  },
+  {
+    "cn": "龙卷风",
+    "en": "tornado storm"
+  },
+  {
+    "cn": "恶地",
+    "en": "badlands landscape"
+  },
+  {
+    "cn": "大提顿",
+    "en": "grand teton"
+  },
+  {
+    "cn": "冰川湾",
+    "en": "glacier bay alaska"
+  },
+  {
+    "cn": "火地岛",
+    "en": "tierra del fuego"
+  },
+  {
+    "cn": "斯瓦尔巴",
+    "en": "svalbard arctic"
+  },
+  {
+    "cn": "亚速尔群岛",
+    "en": "azores islands"
+  },
+  {
+    "cn": "马德拉岛",
+    "en": "madeira island"
+  },
+  {
+    "cn": "埃特纳火山",
+    "en": "mount etna"
+  },
+  {
+    "cn": "熔岩原",
+    "en": "lava field"
+  },
+  {
+    "cn": "鳄鱼",
+    "en": "crocodile river"
+  },
+  {
+    "cn": "变色龙",
+    "en": "chameleon"
   }
 ]

@@ -1,98 +1,6 @@
 {
   "pending": [
     {
-      "cn": "黑森林",
-      "en": "black forest germany"
-    },
-    {
-      "cn": "秋日林间小路",
-      "en": "forest path autumn"
-    },
-    {
-      "cn": "桉树林",
-      "en": "eucalyptus forest"
-    },
-    {
-      "cn": "金合欢树",
-      "en": "acacia tree savanna"
-    },
-    {
-      "cn": "冰架",
-      "en": "antarctic ice shelf"
-    },
-    {
-      "cn": "龙卷风",
-      "en": "tornado storm"
-    },
-    {
-      "cn": "峡谷地",
-      "en": "canyonlands"
-    },
-    {
-      "cn": "恶地",
-      "en": "badlands landscape"
-    },
-    {
-      "cn": "死亡谷",
-      "en": "death valley desert"
-    },
-    {
-      "cn": "大提顿",
-      "en": "grand teton"
-    },
-    {
-      "cn": "冰川湾",
-      "en": "glacier bay alaska"
-    },
-    {
-      "cn": "巴塔哥尼亚",
-      "en": "patagonia landscape"
-    },
-    {
-      "cn": "火地岛",
-      "en": "tierra del fuego"
-    },
-    {
-      "cn": "斯瓦尔巴",
-      "en": "svalbard arctic"
-    },
-    {
-      "cn": "法罗群岛",
-      "en": "faroe islands"
-    },
-    {
-      "cn": "天空岛",
-      "en": "isle of skye"
-    },
-    {
-      "cn": "亚速尔群岛",
-      "en": "azores islands"
-    },
-    {
-      "cn": "马德拉岛",
-      "en": "madeira island"
-    },
-    {
-      "cn": "埃特纳火山",
-      "en": "mount etna"
-    },
-    {
-      "cn": "熔岩原",
-      "en": "lava field"
-    },
-    {
-      "cn": "犀牛",
-      "en": "rhino savanna"
-    },
-    {
-      "cn": "鳄鱼",
-      "en": "crocodile river"
-    },
-    {
-      "cn": "变色龙",
-      "en": "chameleon"
-    },
-    {
       "cn": "箭毒蛙",
       "en": "poison dart frog"
     },
@@ -2658,6 +2566,91 @@
       "cn": "藤蔓丛林",
       "en": "jungle vines",
       "ts": "2026-11-27T23:42:17.583770"
+    },
+    {
+      "cn": "黑森林",
+      "en": "black forest germany",
+      "ts": "2026-11-30T23:45:07.679466"
+    },
+    {
+      "cn": "秋日林间小路",
+      "en": "forest path autumn",
+      "ts": "2026-11-30T23:45:07.679484"
+    },
+    {
+      "cn": "桉树林",
+      "en": "eucalyptus forest",
+      "ts": "2026-11-30T23:45:07.679486"
+    },
+    {
+      "cn": "金合欢树",
+      "en": "acacia tree savanna",
+      "ts": "2026-11-30T23:45:07.679488"
+    },
+    {
+      "cn": "冰架",
+      "en": "antarctic ice shelf",
+      "ts": "2026-11-30T23:45:07.679490"
+    },
+    {
+      "cn": "龙卷风",
+      "en": "tornado storm",
+      "ts": "2026-11-30T23:45:07.679492"
+    },
+    {
+      "cn": "恶地",
+      "en": "badlands landscape",
+      "ts": "2026-11-30T23:45:07.679494"
+    },
+    {
+      "cn": "大提顿",
+      "en": "grand teton",
+      "ts": "2026-11-30T23:45:07.679495"
+    },
+    {
+      "cn": "冰川湾",
+      "en": "glacier bay alaska",
+      "ts": "2026-11-30T23:45:07.679497"
+    },
+    {
+      "cn": "火地岛",
+      "en": "tierra del fuego",
+      "ts": "2026-11-30T23:45:07.679499"
+    },
+    {
+      "cn": "斯瓦尔巴",
+      "en": "svalbard arctic",
+      "ts": "2026-11-30T23:45:07.679500"
+    },
+    {
+      "cn": "亚速尔群岛",
+      "en": "azores islands",
+      "ts": "2026-11-30T23:45:07.679502"
+    },
+    {
+      "cn": "马德拉岛",
+      "en": "madeira island",
+      "ts": "2026-11-30T23:45:07.679503"
+    },
+    {
+      "cn": "埃特纳火山",
+      "en": "mount etna",
+      "ts": "2026-11-30T23:45:07.679505"
+    },
+    {
+      "cn": "熔岩原",
+      "en": "lava field",
+      "ts": "2026-11-30T23:45:07.679507"
+    },
+    {
+      "cn": "鳄鱼",
+      "en": "crocodile river",
+      "ts": "2026-11-30T23:45:07.679508"
+    },
+    {
+      "cn": "变色龙",
+      "en": "chameleon",
+      "ts": "2026-11-30T23:45:07.679510"
     }
   ],
   "rejected": [
@@ -3284,6 +3277,36 @@
     {
       "cn": "苔原",
       "en": "tundra landscape",
+      "reason": "历史已用过/重复"
+    },
+    {
+      "cn": "峡谷地",
+      "en": "canyonlands",
+      "reason": "题材黑名单(梯田/沟壑等)"
+    },
+    {
+      "cn": "死亡谷",
+      "en": "death valley desert",
+      "reason": "历史已用过/重复"
+    },
+    {
+      "cn": "巴塔哥尼亚",
+      "en": "patagonia landscape",
+      "reason": "历史已用过/重复"
+    },
+    {
+      "cn": "法罗群岛",
+      "en": "faroe islands",
+      "reason": "历史已用过/重复"
+    },
+    {
+      "cn": "天空岛",
+      "en": "isle of skye",
+      "reason": "历史已用过/重复"
+    },
+    {
+      "cn": "犀牛",
+      "en": "rhino savanna",
       "reason": "历史已用过/重复"
     }
   ]
