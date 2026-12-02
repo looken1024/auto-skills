@@ -44,7 +44,7 @@ description: "每日调研公众号热门图片/图集趋势，动态把热门�
 写入 `~/.hermes/skills/wechat-ai-publisher/scripts/topics.json`：
 - 先读现有池，按 cn 去重，**每次最多加 5 条**（池子膨胀会稀释每话题的轮换周期）
 - 加之前备份 topics.json（copy 成 topics.json.bak-<ts>）
-- 写回后 `python3 -c "import json;json.load(open(...))"` 验证 JSON 合法
+- 写回后 `python3 -c "import json;json.load(open(...))"` 验证 JSON 合法；**唯一性校验只查单个池内**——topics 与 topics_stunning 之间历史上就有重复条目（`圣诞灯光`、`梯田冬水`、`冬日云海`），用两池合并的 `len(set(cn))==len(cn)` 断言会中途 assert 失败，且此时 json.dump 已落盘、trends.json 未写，需单独补写 trends
 - 节令过期词：在本 skill `references/trends.json` 里记 `{"cn":..,"expires":"YYYY-MM-DD"}`，后续轮次发现过期就从 topics.json 移除
 
 ### Step 4 存档报告
